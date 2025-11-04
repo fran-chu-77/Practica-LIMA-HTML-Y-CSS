@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fundamentos — Contacto</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor">
+      <img src="https://i.pinimg.com/736x/ce/95/15/ce9515b0acd883516d5d0d51629e046d.jpg" alt="Logo del proyecto" class="logo">
+      <h1>Fundamentos — Contacto</h1>
+      <nav aria-label="Menú principal">
+        <ul class="nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="contenido.html">Contenido</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="accesibilidad.html">Accesibilidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section>
+      <h2>Formulario de contacto</h2>
+      <form action="#" method="post" novalidate>
+        <fieldset>
+          <legend>Datos personales</legend>
+          <label for="nombre">Nombre completo</label>
+          <input id="nombre" name="nombre" type="text" required>
+
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" required>
+
+          <label for="asunto">Asunto</label>
+          <input id="asunto" name="asunto" type="text">
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+        </fieldset>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>©Empresa  — Fundamentos HTML</p>
+    </div>
+  </footer>
+</body>
+</html>

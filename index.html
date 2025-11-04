@@ -1,20 +1,58 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="estilos.css">
-    <title>Montaje y mantenimiento de un PC</title>
-    <nav>
-        <a href="index.html">Portada</a>
-        <a href="contenido.html">Componentes y utiles necesarios</a>
-        <a href="recursos.html">Recursos</a>
-        <a href="contacto.html">Contacto</a>
-        <a href="accesibilidad.html">Practicas</a>
-
-    </nav>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fundamentos — Portada</title>
+  <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-    
+  <header class="encabezado">
+    <div class="contenedor">
+      <img src="https://i.pinimg.com/736x/ce/95/15/ce9515b0acd883516d5d0d51629e046d.jpg" alt="Logo del proyecto" class="logo">
+      <h1>Fundamentos del HTML</h1>
+      <nav aria-label="Menú principal">
+        <ul class="nav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="contenido.html">Contenido</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="accesibilidad.html">Accesibilidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section>
+      <h2>Introducción</h2>
+      <p>Fundamentos (HTML5 y CSS3). Incluye estructura semántica, formularios accesibles, tablas, listas y mucho más.</p>
+      <p>Usa el menú para navegar por la página.</p>
+    </section>
+
+    <section class="fichas">
+      <article>
+        <h3>Página de contenido</h3>
+        <p>Explicaciones técnicas, imágenes con texto alternativo y ejemplos de código.</p>
+        <a href="contenido.html">Ver contenido →</a>
+      </article>
+      <article>
+        <h3>Recursos</h3>
+        <p>Enlaces externos y descargas.</p>
+        <a href="recursos.html">Ver recursos →</a>
+      </article>
+      <article>
+        <h3>Contacto</h3>
+        <p>Formulario accesible con validación HTML5.</p>
+        <a href="contacto.html">Contactar →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>©Empresa  — Fundamentos HTML</p>
+    </div>
+  </footer>
 </body>
 </html>
